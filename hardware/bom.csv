@@ -1,0 +1,22 @@
+identificador,componente,modelo,quantidade,encapsulamento,função,referência técnica,estado de confirmação
+U1,Decodificador,MM74HCT138N,1,PDIP-16,Seleciona a janela de E/S,https://www.mouser.com/datasheet/2/149/MM74HCT138-356223.pdf,REV1 e peça informada no histórico
+U2-U4,Portas OR,SN74HCT32N,3,PDIP-14,Qualificam seleção de memória e E/S,https://www.ti.com/lit/ds/symlink/sn74hct32.pdf,REV1 e peças informadas no histórico
+U5,Inversores,SN74HCT04N,1,PDIP-14,Inverte sinais e gera enables,https://www.ti.com/lit/ds/symlink/sn74hct04.pdf,REV1 e peça informada no histórico
+U6-U7,Latches transparentes,SN74HCT573N,2,PDIP-20,Memorizam dados TX e controle,https://www.ti.com/lit/ds/symlink/sn74hct573.pdf,REV1. Protótipo usa 74HC373
+U8-U9,Transceptores tri-state,SN74HCT245N,2,PDIP-20,Retornam dados RX e ACK,https://www.ti.com/lit/ds/symlink/sn74hct245.pdf,REV1. Integração física com Uno pendente
+U10,CPU,Z0840006PSC,1,PDIP-40,Executa boot SO e aplicação,https://www.radiomag.com.de/datasheets/ps0178-19386.pdf,Modelo NMOS provisório. Conferir marcação
+U11,EEPROM,AT28C256-15PU,1,PDIP-28 de 15.24 mm,Armazena boot e imagem do SO,https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT28C256-Industrial-Grade-256-Kbit-Paged-Parallel-EEPROM-Data-Sheet-DS20006386.pdf,Candidata da REV1. Confirmar peça física
+U12,SRAM,KM62256DLP-7L,1,PDIP-28 de 15.24 mm,Memória de execução e trabalho,https://www.knjn.com/datasheets/KM62256D.pdf,DIP confirmado. Código completo provisório
+A1,Ponte serial,Arduino Uno R3,1,Módulo com cabeçalhos,Converte paralelo bidirecional para USB serial,https://content.arduino.cc/assets/A000066-full-pinout.pdf,REV1. Uno físico ainda sem integração
+C1-C12,Capacitores de desacoplamento,100 nF,12,Cerâmico THT passo provisório de 2.50 mm,Desacoplam U1-U12,kicad/REV1/VALIDACAO.md,Valor previsto. Medir passo das peças
+R1,Resistor de pull-up,10 kΩ,1,Axial DIN0207 passo provisório de 7.62 mm,Mantém RESET_N em repouso alto,kicad/REV1/VALIDACAO.md,REV1
+R2-R3,Resistores de pull-down,10 kΩ,2,Axial DIN0207 passo provisório de 7.62 mm,Mantêm DRIVE_RX e ACK baixos na inicialização,kicad/REV1/VALIDACAO.md,REV1
+J1-J3,Conectores,JST XH B2B-XH-A,3,THT de duas vias passo de 2.50 mm,Entrada de 5 V e interfaces de clock e reset,kicad/REV1/VALIDACAO.md,REV1. Conferir cabeamento
+SOQ-U2-U5,Soquetes,Sem fabricante definido,4,DIP-14 de 7.62 mm,Montagem removível das portas HCT,kicad/REV1/VALIDACAO.md,Footprint REV1
+SOQ-U1,Soquete,Sem fabricante definido,1,DIP-16 de 7.62 mm,Montagem removível do decodificador,kicad/REV1/VALIDACAO.md,Footprint REV1
+SOQ-U6-U9,Soquetes,Sem fabricante definido,4,DIP-20 de 7.62 mm,Montagem removível dos latches e transceptores,kicad/REV1/VALIDACAO.md,Footprint REV1
+SOQ-U11-U12,Soquetes,Sem fabricante definido,2,DIP-28 de 15.24 mm,Montagem removível da EEPROM e SRAM,kicad/REV1/VALIDACAO.md,Footprint REV1
+SOQ-U10,Soquete,Sem fabricante definido,1,DIP-40 de 15.24 mm,Montagem removível da CPU,kicad/REV1/VALIDACAO.md,Footprint REV1
+PROT-LATCH,Latch transparente,74HC373,Não confirmada,A confirmar,Latch no protótipo,https://www.ti.com/lit/ds/symlink/sn74hc373.pdf,Informado para o protótipo. Pinagem e limiar diferem de U6-U7
+PROT-CLK,Fonte de clock,1.8432 MHz; modelo a confirmar,1,A confirmar,Clock da CPU,kicad/REV1/VALIDACAO.md,Frequência adquirida informada. Medição pendente
+PROT-RESET,Supervisor de reset,Família TL77xx; variante a confirmar,1,A confirmar,Reset na partida,https://www.ti.com/lit/ds/symlink/tl7705a.pdf,Planejado para o protótipo. Modelo e circuito pendentes

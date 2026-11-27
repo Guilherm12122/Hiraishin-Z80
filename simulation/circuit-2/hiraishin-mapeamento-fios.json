@@ -1,0 +1,633 @@
+{
+  "A0": {
+    "original_terminals": 5,
+    "new_wires": 4,
+    "pins": [
+      "Z80-1-PORTA0",
+      "Memory-9-in0",
+      "Memory-27-in0",
+      "74HC32-411-1B",
+      "74HC04-420-3A"
+    ]
+  },
+  "A1": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA1",
+      "Memory-9-in1",
+      "Memory-27-in1"
+    ]
+  },
+  "A2": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA2",
+      "Memory-9-in2",
+      "Memory-27-in2"
+    ]
+  },
+  "A3": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA3",
+      "Memory-9-in3",
+      "Memory-27-in3"
+    ]
+  },
+  "A4": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA4",
+      "Memory-9-in4",
+      "Memory-27-in4"
+    ]
+  },
+  "A5": {
+    "original_terminals": 4,
+    "new_wires": 3,
+    "pins": [
+      "Z80-1-PORTA5",
+      "Memory-9-in5",
+      "Memory-27-in5",
+      "74HC138-404-A0"
+    ]
+  },
+  "A6": {
+    "original_terminals": 4,
+    "new_wires": 3,
+    "pins": [
+      "Z80-1-PORTA6",
+      "Memory-9-in6",
+      "Memory-27-in6",
+      "74HC138-404-A1"
+    ]
+  },
+  "A7": {
+    "original_terminals": 4,
+    "new_wires": 3,
+    "pins": [
+      "Z80-1-PORTA7",
+      "Memory-9-in7",
+      "Memory-27-in7",
+      "74HC138-404-A2"
+    ]
+  },
+  "A8": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA8",
+      "Memory-9-in8",
+      "Memory-27-in8"
+    ]
+  },
+  "A9": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA9",
+      "Memory-9-in9",
+      "Memory-27-in9"
+    ]
+  },
+  "A10": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA10",
+      "Memory-9-in10",
+      "Memory-27-in10"
+    ]
+  },
+  "A11": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA11",
+      "Memory-9-in11",
+      "Memory-27-in11"
+    ]
+  },
+  "A12": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA12",
+      "Memory-9-in12",
+      "Memory-27-in12"
+    ]
+  },
+  "A13": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA13",
+      "Memory-9-in13",
+      "Memory-27-in13"
+    ]
+  },
+  "A14": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA14",
+      "Memory-9-in14",
+      "Memory-27-in14"
+    ]
+  },
+  "A15": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-PORTA15",
+      "74HC32-410-1A",
+      "74HC04-420-2A"
+    ]
+  },
+  "D0": {
+    "original_terminals": 7,
+    "new_wires": 6,
+    "pins": [
+      "Z80-1-PORTD0",
+      "Memory-9-out0",
+      "Memory-27-out0",
+      "74HC573-430-D0",
+      "74HC573-431-D0",
+      "74HC245-440-B0",
+      "74HC245-441-B0"
+    ]
+  },
+  "D1": {
+    "original_terminals": 7,
+    "new_wires": 6,
+    "pins": [
+      "Z80-1-PORTD1",
+      "Memory-9-out1",
+      "Memory-27-out1",
+      "74HC573-430-D1",
+      "74HC573-431-D1",
+      "74HC245-440-B1",
+      "74HC245-441-B1"
+    ]
+  },
+  "D2": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD2",
+      "Memory-9-out2",
+      "Memory-27-out2",
+      "74HC573-430-D2",
+      "74HC245-440-B2",
+      "74HC245-441-B2"
+    ]
+  },
+  "D3": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD3",
+      "Memory-9-out3",
+      "Memory-27-out3",
+      "74HC573-430-D3",
+      "74HC245-440-B3",
+      "74HC245-441-B3"
+    ]
+  },
+  "D4": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD4",
+      "Memory-9-out4",
+      "Memory-27-out4",
+      "74HC573-430-D4",
+      "74HC245-440-B4",
+      "74HC245-441-B4"
+    ]
+  },
+  "D5": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD5",
+      "Memory-9-out5",
+      "Memory-27-out5",
+      "74HC573-430-D5",
+      "74HC245-440-B5",
+      "74HC245-441-B5"
+    ]
+  },
+  "D6": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD6",
+      "Memory-9-out6",
+      "Memory-27-out6",
+      "74HC573-430-D6",
+      "74HC245-440-B6",
+      "74HC245-441-B6"
+    ]
+  },
+  "D7": {
+    "original_terminals": 6,
+    "new_wires": 5,
+    "pins": [
+      "Z80-1-PORTD7",
+      "Memory-9-out7",
+      "Memory-27-out7",
+      "74HC573-430-D7",
+      "74HC245-440-B7",
+      "74HC245-441-B7"
+    ]
+  },
+  "RESET_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Z80-1-CPORT0RESET",
+      "Fixed Voltage-402-outnod"
+    ]
+  },
+  "VCC": {
+    "original_terminals": 8,
+    "new_wires": 7,
+    "pins": [
+      "Z80-1-CPORT0WAIT",
+      "Z80-1-CPORT0NMI",
+      "Z80-1-CPORT0INT",
+      "Z80-1-CPORT0BUSRQ",
+      "Memory-9-Pin_We",
+      "Fixed Voltage-401-outnod",
+      "74HC245-440-AB/!BA",
+      "74HC245-441-AB/!BA"
+    ]
+  },
+  "CLK": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Z80-1-CPORT0CLK",
+      "Clock-2-outnod"
+    ]
+  },
+  "RD_N": {
+    "original_terminals": 5,
+    "new_wires": 4,
+    "pins": [
+      "Z80-1-CPORT0RD",
+      "Memory-9-Pin_outEnable",
+      "Memory-27-Pin_outEnable",
+      "74HC32-412-1B",
+      "74HC32-412-2B"
+    ]
+  },
+  "WR_N": {
+    "original_terminals": 4,
+    "new_wires": 3,
+    "pins": [
+      "Z80-1-CPORT0WR",
+      "Memory-27-Pin_We",
+      "74HC32-411-2B",
+      "74HC32-411-4B"
+    ]
+  },
+  "IORQ_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Z80-1-CPORT0IORQ",
+      "74HC138-404-!E1"
+    ]
+  },
+  "MREQ_N": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Z80-1-CPORT0MREQ",
+      "74HC32-410-1B",
+      "74HC32-410-3B"
+    ]
+  },
+  "M1_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Z80-1-CPORT0M1",
+      "74HC138-404-E3"
+    ]
+  },
+  "RFSH_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Z80-1-CPORT0RFSH",
+      "74HC04-420-1A"
+    ]
+  },
+  "HALT_N": {
+    "original_terminals": 1,
+    "new_wires": 0,
+    "pins": [
+      "Z80-1-CPORT0HALT"
+    ]
+  },
+  "ROM_CS_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Memory-9-Pin_Cs",
+      "74HC32-410-2Y"
+    ]
+  },
+  "RAM_CS_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Memory-27-Pin_Cs",
+      "74HC32-410-4Y"
+    ]
+  },
+  "UART_RX": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Uno-69-0",
+      "SerialTerm-70-pin0"
+    ]
+  },
+  "UART_TX": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Uno-69-1",
+      "SerialTerm-70-pin1"
+    ]
+  },
+  "REQ": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Uno-69-10",
+      "74HC573-431-Q0"
+    ]
+  },
+  "ACK": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Uno-69-11",
+      "74HC245-441-A0"
+    ]
+  },
+  "RX_MODE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "Uno-69-12",
+      "74HC573-431-Q1"
+    ]
+  },
+  "DRIVE_RX": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-13",
+      "74HC04-420-6A",
+      "74HC573-430-!OE"
+    ]
+  },
+  "P0": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-2",
+      "74HC573-430-Q0",
+      "74HC245-440-A0"
+    ]
+  },
+  "P1": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-3",
+      "74HC573-430-Q1",
+      "74HC245-440-A1"
+    ]
+  },
+  "P2": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-4",
+      "74HC573-430-Q2",
+      "74HC245-440-A2"
+    ]
+  },
+  "P3": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-5",
+      "74HC573-430-Q3",
+      "74HC245-440-A3"
+    ]
+  },
+  "P4": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-6",
+      "74HC573-430-Q4",
+      "74HC245-440-A4"
+    ]
+  },
+  "P5": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-7",
+      "74HC573-430-Q5",
+      "74HC245-440-A5"
+    ]
+  },
+  "P6": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-8",
+      "74HC573-430-Q6",
+      "74HC245-440-A6"
+    ]
+  },
+  "P7": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "Uno-69-9",
+      "74HC573-430-Q7",
+      "74HC245-440-A7"
+    ]
+  },
+  "GND": {
+    "original_terminals": 18,
+    "new_wires": 17,
+    "pins": [
+      "Ground-403-Gnd",
+      "74HC138-404-!E2",
+      "74HC32-412-4A",
+      "74HC32-412-4B",
+      "74HC573-431-!OE",
+      "74HC573-431-D2",
+      "74HC573-431-D3",
+      "74HC573-431-D4",
+      "74HC573-431-D5",
+      "74HC573-431-D6",
+      "74HC573-431-D7",
+      "74HC245-441-A1",
+      "74HC245-441-A2",
+      "74HC245-441-A3",
+      "74HC245-441-A4",
+      "74HC245-441-A5",
+      "74HC245-441-A6",
+      "74HC245-441-A7"
+    ]
+  },
+  "IO_CS_N": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "74HC138-404-!Q0",
+      "74HC32-411-1A",
+      "74HC32-411-3A"
+    ]
+  },
+  "ROM_BASE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-410-1Y",
+      "74HC32-410-2A"
+    ]
+  },
+  "REFRESH": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "74HC32-410-2B",
+      "74HC32-410-4B",
+      "74HC04-420-1Y"
+    ]
+  },
+  "NOT_A15": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-410-3A",
+      "74HC04-420-2Y"
+    ]
+  },
+  "RAM_BASE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-410-3Y",
+      "74HC32-410-4A"
+    ]
+  },
+  "DATA_SEL": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "74HC32-411-1Y",
+      "74HC32-411-2A",
+      "74HC32-412-2A"
+    ]
+  },
+  "DATA_WRITE_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-411-2Y",
+      "74HC04-420-4A"
+    ]
+  },
+  "NOT_A0": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-411-3B",
+      "74HC04-420-3Y"
+    ]
+  },
+  "CTRL_SEL": {
+    "original_terminals": 3,
+    "new_wires": 2,
+    "pins": [
+      "74HC32-411-3Y",
+      "74HC32-411-4A",
+      "74HC32-412-1A"
+    ]
+  },
+  "CTRL_WRITE_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-411-4Y",
+      "74HC04-420-5A"
+    ]
+  },
+  "STATUS_OE_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-412-1Y",
+      "74HC245-441-!OE"
+    ]
+  },
+  "DATA_READ_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-412-2Y",
+      "74HC32-412-3A"
+    ]
+  },
+  "NOT_DRIVE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-412-3B",
+      "74HC04-420-6Y"
+    ]
+  },
+  "RX_OE_N": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC32-412-3Y",
+      "74HC245-440-!OE"
+    ]
+  },
+  "DATA_LE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC04-420-4Y",
+      "74HC573-430-IE"
+    ]
+  },
+  "CTRL_LE": {
+    "original_terminals": 2,
+    "new_wires": 1,
+    "pins": [
+      "74HC04-420-5Y",
+      "74HC573-431-IE"
+    ]
+  }
+}
