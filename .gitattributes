@@ -1,3 +1,4 @@
 * text=auto eol=lf
 *.hex text eol=lf
 *.sim1 text eol=lf
+simulation/circuit-2/physical/conexoes-fisicas.csv -text !eol whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -1,0 +1,199 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T16:43:44",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2586842b-a0e3-573c-a751-7b463cefe961",
+            "violations": [
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 3 [A1, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 54.61
+                            },
+                            "uuid": "4de7ecc9-796d-567a-9cb5-e09676666ae6"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 4 [A2, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 57.15
+                            },
+                            "uuid": "9b3f25e9-5f2f-59bf-b2e1-e694ea4d85bc"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 5 [A3, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 59.69
+                            },
+                            "uuid": "85fcd301-48a5-53b4-8687-8251bb063a58"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 6 [A4, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 62.23
+                            },
+                            "uuid": "e669805f-289f-557a-b461-dfb934c9581a"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 7 [A5, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 64.77
+                            },
+                            "uuid": "23fc30ce-d99c-5fe2-93ef-f8e62941d41a"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 8 [A6, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 67.31
+                            },
+                            "uuid": "a5cc2039-8b71-5731-ae8a-d1d402794df5"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Os pinos do tipo Tri-state e Power input estão conectados",
+                    "items": [
+                        {
+                            "description": "Symbol U9 Pino 9 [A7, Tri-state, Line]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 69.85
+                            },
+                            "uuid": "5a2d93fe-c0ff-5ec1-a24f-c90a58b7add5"
+                        },
+                        {
+                            "description": "Symbol U9 Pino 10 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 85.09
+                            },
+                            "uuid": "08f33b61-4feb-520d-a24a-d0fbc7016193"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "Hiraishin-Z80-REV2.kicad_sch"
+}

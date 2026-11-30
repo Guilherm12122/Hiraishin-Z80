@@ -15,7 +15,8 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 CIRCUIT = ROOT / "simulation/circuit-2"
-SIM = CIRCUIT / "hiraishin-integrado-cis-tudo-por-fios.sim1"
+SIM = CIRCUIT / "physical/hiraishin-integrado-cis-fisico.sim1"
+DIAGNOSTIC = SIM.with_name("hiraishin-integrado-cis-fisico-diagnostico.sim1")
 ROM = CIRCUIT / "rom-completa.hex"
 APP = ROOT / "software/examples/adivinhacao.hex"
 SKETCH = ROOT / "firmware/arduino/ponte-bidirecional"
@@ -29,9 +30,8 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def check_release():
-    rom = read_image(ROM)
-    source = SIM.read_text(encoding="utf-8-sig")
+def check_simulation(path, frequency, rom):
+    source = path.read_text(encoding="utf-8-sig")
     memory = re.search(r'<item [^\n]*CircId="Memory-9"[^\n]*\bMem="([^"]+)"', source)
     require(memory is not None, "A ROM embutida não foi encontrada.")
     cells = [int(cell or 0) for cell in memory[1].split(",")]
@@ -40,18 +40,13 @@ def check_release():
     require(all(0 <= address < 0x8000 for address in rom), "Intel HEX fora da ROM.")
     require(all((cells[address] if address < len(cells) else 0) == rom.get(address, 0)
                 for address in range(0x8000)), "ROM embutida difere de rom-completa.hex.")
-    for address in (0x421C, 0x4235, 0x4267, 0x4291):
-        require(bytes(rom[index] for index in range(address - 2, address + 1)) == b"\x01\x00\x50",
-                f"Timeout divergente em {address:04X}h.")
-    require(len(cells) > SO_LOAD and rom[0x0112] + 256 * rom[0x0113]
-            == sum(address >= SO_LOAD for address in rom), "SO_SIZE não bate com a ROM.")
     clock = re.search(r'<item [^\n]*CircId="Clock-2"[^\n]*\bFreq="([^"]+)"', source)
-    require(clock is not None and clock[1] == "10 kHz", "Clock da simulação divergente.")
+    require(clock is not None and clock[1] == frequency, f"Clock divergente: {path.name}.")
     avr = re.search(r'<mainCompProps [^>]+>', source)
     require(avr is not None, "Configuração do AVR não encontrada.")
     avr_props = dict(re.findall(r'(\w+)="([^"]*)"', avr[0]))
     program = Path(avr_props["Program"])
-    require(not program.is_absolute() and (SIM.parent / program).resolve() == UNO.resolve(),
+    require(not program.is_absolute() and (path.parent / program).resolve() == UNO.resolve(),
             "Caminho do AVR divergente.")
     require(avr_props["Frequency"] == "16 MHz", "Clock do AVR divergente.")
     terminal = re.search(r'<item [^\n]*CircId="SerialTerm-70"[^\n]*>', source)
@@ -59,6 +54,17 @@ def check_release():
         setting in terminal[0] for setting in ('Baudrate="9600 _Bd"',
                                                'DataBits="8 _bits"', 'StopBits="1 _bits"')),
         "Parâmetros do terminal serial divergentes.")
+
+
+def check_release():
+    rom = read_image(ROM)
+    for address in (0x421C, 0x4235, 0x4267, 0x4291):
+        require(bytes(rom[index] for index in range(address - 2, address + 1)) == b"\x01\x00\x50",
+                f"Timeout divergente em {address:04X}h.")
+    require(rom[0x0112] + 256 * rom[0x0113] == sum(address >= SO_LOAD for address in rom),
+            "SO_SIZE não bate com a ROM.")
+    check_simulation(SIM, "1.8432 MHz", rom)
+    check_simulation(DIAGNOSTIC, "10 kHz", rom)
 
     expected = 0xC000
     for address, data, _ in read_records(APP):

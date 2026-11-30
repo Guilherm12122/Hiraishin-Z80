@@ -1,0 +1,432 @@
+{
+  "redes": {
+    "A0": [
+      "74HC04-420-3A",
+      "74HC32-411-1B",
+      "Memory-27-in0",
+      "Memory-9-in0",
+      "Z80-1-PORTA0"
+    ],
+    "A1": [
+      "Memory-27-in1",
+      "Memory-9-in1",
+      "Z80-1-PORTA1"
+    ],
+    "A2": [
+      "Memory-27-in2",
+      "Memory-9-in2",
+      "Z80-1-PORTA2"
+    ],
+    "A3": [
+      "Memory-27-in3",
+      "Memory-9-in3",
+      "Z80-1-PORTA3"
+    ],
+    "A4": [
+      "Memory-27-in4",
+      "Memory-9-in4",
+      "Z80-1-PORTA4"
+    ],
+    "A5": [
+      "74HC138-404-A0",
+      "Memory-27-in5",
+      "Memory-9-in5",
+      "Z80-1-PORTA5"
+    ],
+    "A6": [
+      "74HC138-404-A1",
+      "Memory-27-in6",
+      "Memory-9-in6",
+      "Z80-1-PORTA6"
+    ],
+    "A7": [
+      "74HC138-404-A2",
+      "Memory-27-in7",
+      "Memory-9-in7",
+      "Z80-1-PORTA7"
+    ],
+    "A8": [
+      "Memory-27-in8",
+      "Memory-9-in8",
+      "Z80-1-PORTA8"
+    ],
+    "A9": [
+      "Memory-27-in9",
+      "Memory-9-in9",
+      "Z80-1-PORTA9"
+    ],
+    "A10": [
+      "Memory-27-in10",
+      "Memory-9-in10",
+      "Z80-1-PORTA10"
+    ],
+    "A11": [
+      "Memory-27-in11",
+      "Memory-9-in11",
+      "Z80-1-PORTA11"
+    ],
+    "A12": [
+      "Memory-27-in12",
+      "Memory-9-in12",
+      "Z80-1-PORTA12"
+    ],
+    "A13": [
+      "Memory-27-in13",
+      "Memory-9-in13",
+      "Z80-1-PORTA13"
+    ],
+    "A14": [
+      "Memory-27-in14",
+      "Memory-9-in14",
+      "Z80-1-PORTA14"
+    ],
+    "A15": [
+      "74HC04-420-2A",
+      "74HC32-410-1A",
+      "Z80-1-PORTA15"
+    ],
+    "D0": [
+      "74HC245-440-B0",
+      "74HC245-441-B0",
+      "74HC373-430-D0",
+      "74HC373-431-D0",
+      "Memory-27-out0",
+      "Memory-9-out0",
+      "Z80-1-PORTD0"
+    ],
+    "D1": [
+      "74HC245-440-B1",
+      "74HC245-441-B1",
+      "74HC373-430-D1",
+      "74HC373-431-D1",
+      "Memory-27-out1",
+      "Memory-9-out1",
+      "Z80-1-PORTD1"
+    ],
+    "D2": [
+      "74HC245-440-B2",
+      "74HC245-441-B2",
+      "74HC373-430-D2",
+      "Memory-27-out2",
+      "Memory-9-out2",
+      "Z80-1-PORTD2"
+    ],
+    "D3": [
+      "74HC245-440-B3",
+      "74HC245-441-B3",
+      "74HC373-430-D3",
+      "Memory-27-out3",
+      "Memory-9-out3",
+      "Z80-1-PORTD3"
+    ],
+    "D4": [
+      "74HC245-440-B4",
+      "74HC245-441-B4",
+      "74HC373-430-D4",
+      "Memory-27-out4",
+      "Memory-9-out4",
+      "Z80-1-PORTD4"
+    ],
+    "D5": [
+      "74HC245-440-B5",
+      "74HC245-441-B5",
+      "74HC373-430-D5",
+      "Memory-27-out5",
+      "Memory-9-out5",
+      "Z80-1-PORTD5"
+    ],
+    "D6": [
+      "74HC245-440-B6",
+      "74HC245-441-B6",
+      "74HC373-430-D6",
+      "Memory-27-out6",
+      "Memory-9-out6",
+      "Z80-1-PORTD6"
+    ],
+    "D7": [
+      "74HC245-440-B7",
+      "74HC245-441-B7",
+      "74HC373-430-D7",
+      "Memory-27-out7",
+      "Memory-9-out7",
+      "Z80-1-PORTD7"
+    ],
+    "RESET_N": [
+      "And Gate-704-out",
+      "Resistor-703-lPin",
+      "Z80-1-CPORT0RESET"
+    ],
+    "VCC": [
+      "74HC245-440-AB/!BA",
+      "74HC245-441-AB/!BA",
+      "And Gate-704-in1",
+      "Capacitor-721-lPin",
+      "Capacitor-722-lPin",
+      "Capacitor-723-lPin",
+      "Capacitor-724-lPin",
+      "Capacitor-725-lPin",
+      "Capacitor-726-lPin",
+      "Capacitor-727-lPin",
+      "Capacitor-728-lPin",
+      "Capacitor-729-lPin",
+      "Capacitor-730-lPin",
+      "Capacitor-731-lPin",
+      "Capacitor-732-lPin",
+      "Capacitor-733-lPin",
+      "Fixed Voltage-401-outnod",
+      "Memory-9-Pin_We",
+      "Resistor-701-lPin",
+      "Resistor-703-rPin",
+      "Resistor-711-lPin",
+      "Resistor-712-lPin",
+      "Resistor-713-lPin",
+      "Resistor-714-lPin"
+    ],
+    "CLK": [
+      "Clock-2-outnod",
+      "Z80-1-CPORT0CLK"
+    ],
+    "RD_N": [
+      "74HC32-412-1B",
+      "74HC32-412-2B",
+      "Memory-27-Pin_outEnable",
+      "Memory-9-Pin_outEnable",
+      "Z80-1-CPORT0RD"
+    ],
+    "WR_N": [
+      "74HC32-411-2B",
+      "74HC32-411-4B",
+      "Memory-27-Pin_We",
+      "Z80-1-CPORT0WR"
+    ],
+    "IORQ_N": [
+      "74HC138-404-!E1",
+      "Z80-1-CPORT0IORQ"
+    ],
+    "MREQ_N": [
+      "74HC32-410-1B",
+      "74HC32-410-3B",
+      "Z80-1-CPORT0MREQ"
+    ],
+    "M1_N": [
+      "74HC138-404-E3",
+      "Z80-1-CPORT0M1"
+    ],
+    "RFSH_N": [
+      "74HC04-420-1A",
+      "Z80-1-CPORT0RFSH"
+    ],
+    "HALT_N": [
+      "Z80-1-CPORT0HALT"
+    ],
+    "ROM_CS_N": [
+      "74HC32-410-2Y",
+      "Memory-9-Pin_Cs"
+    ],
+    "RAM_CS_N": [
+      "74HC32-410-4Y",
+      "Memory-27-Pin_Cs"
+    ],
+    "UART_RX": [
+      "SerialTerm-70-pin0",
+      "Uno-69-0"
+    ],
+    "UART_TX": [
+      "SerialTerm-70-pin1",
+      "Uno-69-1"
+    ],
+    "REQ": [
+      "74HC373-431-Q0",
+      "Uno-69-10"
+    ],
+    "ACK": [
+      "74HC245-441-A0",
+      "Uno-69-11"
+    ],
+    "RX_MODE": [
+      "74HC373-431-Q1",
+      "Uno-69-12"
+    ],
+    "DRIVE_RX": [
+      "74HC04-420-6A",
+      "74HC373-430-!OE",
+      "Uno-69-13"
+    ],
+    "P0": [
+      "74HC245-440-A0",
+      "74HC373-430-Q0",
+      "Uno-69-2"
+    ],
+    "P1": [
+      "74HC245-440-A1",
+      "74HC373-430-Q1",
+      "Uno-69-3"
+    ],
+    "P2": [
+      "74HC245-440-A2",
+      "74HC373-430-Q2",
+      "Uno-69-4"
+    ],
+    "P3": [
+      "74HC245-440-A3",
+      "74HC373-430-Q3",
+      "Uno-69-5"
+    ],
+    "P4": [
+      "74HC245-440-A4",
+      "74HC373-430-Q4",
+      "Uno-69-6"
+    ],
+    "P5": [
+      "74HC245-440-A5",
+      "74HC373-430-Q5",
+      "Uno-69-7"
+    ],
+    "P6": [
+      "74HC245-440-A6",
+      "74HC373-430-Q6",
+      "Uno-69-8"
+    ],
+    "P7": [
+      "74HC245-440-A7",
+      "74HC373-430-Q7",
+      "Uno-69-9"
+    ],
+    "GND": [
+      "74HC138-404-!E2",
+      "74HC245-441-A1",
+      "74HC245-441-A2",
+      "74HC245-441-A3",
+      "74HC245-441-A4",
+      "74HC245-441-A5",
+      "74HC245-441-A6",
+      "74HC245-441-A7",
+      "74HC32-412-4A",
+      "74HC32-412-4B",
+      "74HC373-431-!OE",
+      "74HC373-431-D2",
+      "74HC373-431-D3",
+      "74HC373-431-D4",
+      "74HC373-431-D5",
+      "74HC373-431-D6",
+      "74HC373-431-D7",
+      "Capacitor-702-rPin",
+      "Capacitor-721-rPin",
+      "Capacitor-722-rPin",
+      "Capacitor-723-rPin",
+      "Capacitor-724-rPin",
+      "Capacitor-725-rPin",
+      "Capacitor-726-rPin",
+      "Capacitor-727-rPin",
+      "Capacitor-728-rPin",
+      "Capacitor-729-rPin",
+      "Capacitor-730-rPin",
+      "Capacitor-731-rPin",
+      "Capacitor-732-rPin",
+      "Capacitor-733-rPin",
+      "Ground-403-Gnd",
+      "Push-706-switch0pinN",
+      "Uno-69-GND2"
+    ],
+    "IO_CS_N": [
+      "74HC138-404-!Q0",
+      "74HC32-411-1A",
+      "74HC32-411-3A"
+    ],
+    "ROM_BASE": [
+      "74HC32-410-1Y",
+      "74HC32-410-2A"
+    ],
+    "REFRESH": [
+      "74HC04-420-1Y",
+      "74HC32-410-2B",
+      "74HC32-410-4B"
+    ],
+    "NOT_A15": [
+      "74HC04-420-2Y",
+      "74HC32-410-3A"
+    ],
+    "RAM_BASE": [
+      "74HC32-410-3Y",
+      "74HC32-410-4A"
+    ],
+    "DATA_SEL": [
+      "74HC32-411-1Y",
+      "74HC32-411-2A",
+      "74HC32-412-2A"
+    ],
+    "DATA_WRITE_N": [
+      "74HC04-420-4A",
+      "74HC32-411-2Y"
+    ],
+    "NOT_A0": [
+      "74HC04-420-3Y",
+      "74HC32-411-3B"
+    ],
+    "CTRL_SEL": [
+      "74HC32-411-3Y",
+      "74HC32-411-4A",
+      "74HC32-412-1A"
+    ],
+    "CTRL_WRITE_N": [
+      "74HC04-420-5A",
+      "74HC32-411-4Y"
+    ],
+    "STATUS_OE_N": [
+      "74HC245-441-!OE",
+      "74HC32-412-1Y"
+    ],
+    "DATA_READ_N": [
+      "74HC32-412-2Y",
+      "74HC32-412-3A"
+    ],
+    "NOT_DRIVE": [
+      "74HC04-420-6Y",
+      "74HC32-412-3B"
+    ],
+    "RX_OE_N": [
+      "74HC245-440-!OE",
+      "74HC32-412-3Y"
+    ],
+    "DATA_LE": [
+      "74HC04-420-4Y",
+      "74HC373-430-LE"
+    ],
+    "CTRL_LE": [
+      "74HC04-420-5Y",
+      "74HC373-431-LE"
+    ],
+    "INT_N": [
+      "Resistor-711-rPin",
+      "Z80-1-CPORT0INT"
+    ],
+    "NMI_N": [
+      "Resistor-712-rPin",
+      "Z80-1-CPORT0NMI"
+    ],
+    "WAIT_N": [
+      "Resistor-713-rPin",
+      "Z80-1-CPORT0WAIT"
+    ],
+    "BUSRQ_N": [
+      "Resistor-714-rPin",
+      "Z80-1-CPORT0BUSRQ"
+    ],
+    "RESET_CT": [
+      "And Gate-704-in0",
+      "Capacitor-702-lPin",
+      "Resistor-701-rPin",
+      "Resistor-705-lPin"
+    ],
+    "RESET_BOTAO": [
+      "Push-706-pinP0",
+      "Resistor-705-rPin"
+    ]
+  },
+  "perfis_clock": [
+    "1.8432 MHz",
+    "10 kHz"
+  ],
+  "redes_logicas_origem": 67,
+  "terminais_origem": 229
+}

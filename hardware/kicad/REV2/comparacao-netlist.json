@@ -1,0 +1,2137 @@
+{
+  "redes_origem": 73,
+  "terminais_origem": 276,
+  "redes_conectadas_origem": 72,
+  "terminais_conectados_origem": 275,
+  "terminais_traduzidos": 265,
+  "redes_fisicas_exportadas": 72,
+  "pinos_fisicos_conferidos": 313,
+  "pinos_verificados_csv_e_protoboard": 332,
+  "divergencias_csv_e_protoboard": {},
+  "combinacoes_logicas_conferidas": 4096,
+  "pinos_ausentes": [],
+  "divergencias": {},
+  "pinos_inesperados": [],
+  "nc_com_sinal": {},
+  "redes": {
+    "A0": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-3A",
+          "kicad": "U5.5",
+          "funcao": "",
+          "rede_exportada": "A0"
+        },
+        {
+          "simulide": "74HC32-411-1B",
+          "kicad": "U3.2",
+          "funcao": "",
+          "rede_exportada": "A0"
+        },
+        {
+          "simulide": "Memory-27-in0",
+          "kicad": "U12.10",
+          "funcao": "A0",
+          "rede_exportada": "A0"
+        },
+        {
+          "simulide": "Memory-9-in0",
+          "kicad": "U11.10",
+          "funcao": "A0",
+          "rede_exportada": "A0"
+        },
+        {
+          "simulide": "Z80-1-PORTA0",
+          "kicad": "U10.30",
+          "funcao": "A_{0}",
+          "rede_exportada": "A0"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A1": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in1",
+          "kicad": "U12.9",
+          "funcao": "A1",
+          "rede_exportada": "A1"
+        },
+        {
+          "simulide": "Memory-9-in1",
+          "kicad": "U11.9",
+          "funcao": "A1",
+          "rede_exportada": "A1"
+        },
+        {
+          "simulide": "Z80-1-PORTA1",
+          "kicad": "U10.31",
+          "funcao": "A_{1}",
+          "rede_exportada": "A1"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A2": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in2",
+          "kicad": "U12.8",
+          "funcao": "A2",
+          "rede_exportada": "A2"
+        },
+        {
+          "simulide": "Memory-9-in2",
+          "kicad": "U11.8",
+          "funcao": "A2",
+          "rede_exportada": "A2"
+        },
+        {
+          "simulide": "Z80-1-PORTA2",
+          "kicad": "U10.32",
+          "funcao": "A_{2}",
+          "rede_exportada": "A2"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A3": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in3",
+          "kicad": "U12.7",
+          "funcao": "A3",
+          "rede_exportada": "A3"
+        },
+        {
+          "simulide": "Memory-9-in3",
+          "kicad": "U11.7",
+          "funcao": "A3",
+          "rede_exportada": "A3"
+        },
+        {
+          "simulide": "Z80-1-PORTA3",
+          "kicad": "U10.33",
+          "funcao": "A_{3}",
+          "rede_exportada": "A3"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A4": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in4",
+          "kicad": "U12.6",
+          "funcao": "A4",
+          "rede_exportada": "A4"
+        },
+        {
+          "simulide": "Memory-9-in4",
+          "kicad": "U11.6",
+          "funcao": "A4",
+          "rede_exportada": "A4"
+        },
+        {
+          "simulide": "Z80-1-PORTA4",
+          "kicad": "U10.34",
+          "funcao": "A_{4}",
+          "rede_exportada": "A4"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A5": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-A0",
+          "kicad": "U1.1",
+          "funcao": "A0",
+          "rede_exportada": "A5"
+        },
+        {
+          "simulide": "Memory-27-in5",
+          "kicad": "U12.5",
+          "funcao": "A5",
+          "rede_exportada": "A5"
+        },
+        {
+          "simulide": "Memory-9-in5",
+          "kicad": "U11.5",
+          "funcao": "A5",
+          "rede_exportada": "A5"
+        },
+        {
+          "simulide": "Z80-1-PORTA5",
+          "kicad": "U10.35",
+          "funcao": "A_{5}",
+          "rede_exportada": "A5"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A6": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-A1",
+          "kicad": "U1.2",
+          "funcao": "A1",
+          "rede_exportada": "A6"
+        },
+        {
+          "simulide": "Memory-27-in6",
+          "kicad": "U12.4",
+          "funcao": "A6",
+          "rede_exportada": "A6"
+        },
+        {
+          "simulide": "Memory-9-in6",
+          "kicad": "U11.4",
+          "funcao": "A6",
+          "rede_exportada": "A6"
+        },
+        {
+          "simulide": "Z80-1-PORTA6",
+          "kicad": "U10.36",
+          "funcao": "A_{6}",
+          "rede_exportada": "A6"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A7": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-A2",
+          "kicad": "U1.3",
+          "funcao": "A2",
+          "rede_exportada": "A7"
+        },
+        {
+          "simulide": "Memory-27-in7",
+          "kicad": "U12.3",
+          "funcao": "A7",
+          "rede_exportada": "A7"
+        },
+        {
+          "simulide": "Memory-9-in7",
+          "kicad": "U11.3",
+          "funcao": "A7",
+          "rede_exportada": "A7"
+        },
+        {
+          "simulide": "Z80-1-PORTA7",
+          "kicad": "U10.37",
+          "funcao": "A_{7}",
+          "rede_exportada": "A7"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A8": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in8",
+          "kicad": "U12.25",
+          "funcao": "A8",
+          "rede_exportada": "A8"
+        },
+        {
+          "simulide": "Memory-9-in8",
+          "kicad": "U11.25",
+          "funcao": "A8",
+          "rede_exportada": "A8"
+        },
+        {
+          "simulide": "Z80-1-PORTA8",
+          "kicad": "U10.38",
+          "funcao": "A_{8}",
+          "rede_exportada": "A8"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A9": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in9",
+          "kicad": "U12.24",
+          "funcao": "A9",
+          "rede_exportada": "A9"
+        },
+        {
+          "simulide": "Memory-9-in9",
+          "kicad": "U11.24",
+          "funcao": "A9",
+          "rede_exportada": "A9"
+        },
+        {
+          "simulide": "Z80-1-PORTA9",
+          "kicad": "U10.39",
+          "funcao": "A_{9}",
+          "rede_exportada": "A9"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A10": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in10",
+          "kicad": "U12.21",
+          "funcao": "A10",
+          "rede_exportada": "A10"
+        },
+        {
+          "simulide": "Memory-9-in10",
+          "kicad": "U11.21",
+          "funcao": "A10",
+          "rede_exportada": "A10"
+        },
+        {
+          "simulide": "Z80-1-PORTA10",
+          "kicad": "U10.40",
+          "funcao": "A_{10}",
+          "rede_exportada": "A10"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A11": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in11",
+          "kicad": "U12.23",
+          "funcao": "A11",
+          "rede_exportada": "A11"
+        },
+        {
+          "simulide": "Memory-9-in11",
+          "kicad": "U11.23",
+          "funcao": "A11",
+          "rede_exportada": "A11"
+        },
+        {
+          "simulide": "Z80-1-PORTA11",
+          "kicad": "U10.1",
+          "funcao": "A_{11}",
+          "rede_exportada": "A11"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A12": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in12",
+          "kicad": "U12.2",
+          "funcao": "A12",
+          "rede_exportada": "A12"
+        },
+        {
+          "simulide": "Memory-9-in12",
+          "kicad": "U11.2",
+          "funcao": "A12",
+          "rede_exportada": "A12"
+        },
+        {
+          "simulide": "Z80-1-PORTA12",
+          "kicad": "U10.2",
+          "funcao": "A_{12}",
+          "rede_exportada": "A12"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A13": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in13",
+          "kicad": "U12.26",
+          "funcao": "A13",
+          "rede_exportada": "A13"
+        },
+        {
+          "simulide": "Memory-9-in13",
+          "kicad": "U11.26",
+          "funcao": "A13",
+          "rede_exportada": "A13"
+        },
+        {
+          "simulide": "Z80-1-PORTA13",
+          "kicad": "U10.3",
+          "funcao": "A_{13}",
+          "rede_exportada": "A13"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A14": {
+      "traduzidos": [
+        {
+          "simulide": "Memory-27-in14",
+          "kicad": "U12.1",
+          "funcao": "A14",
+          "rede_exportada": "A14"
+        },
+        {
+          "simulide": "Memory-9-in14",
+          "kicad": "U11.1",
+          "funcao": "A14",
+          "rede_exportada": "A14"
+        },
+        {
+          "simulide": "Z80-1-PORTA14",
+          "kicad": "U10.4",
+          "funcao": "A_{14}",
+          "rede_exportada": "A14"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "A15": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-2A",
+          "kicad": "U5.3",
+          "funcao": "",
+          "rede_exportada": "A15"
+        },
+        {
+          "simulide": "74HC32-410-1A",
+          "kicad": "U2.1",
+          "funcao": "",
+          "rede_exportada": "A15"
+        },
+        {
+          "simulide": "Z80-1-PORTA15",
+          "kicad": "U10.5",
+          "funcao": "A_{15}",
+          "rede_exportada": "A15"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D0": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B0",
+          "kicad": "U8.18",
+          "funcao": "B0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "74HC245-441-B0",
+          "kicad": "U9.18",
+          "funcao": "B0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "74HC373-430-D0",
+          "kicad": "U6.3",
+          "funcao": "D0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "74HC373-431-D0",
+          "kicad": "U7.3",
+          "funcao": "D0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "Memory-27-out0",
+          "kicad": "U12.11",
+          "funcao": "Q0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "Memory-9-out0",
+          "kicad": "U11.11",
+          "funcao": "D0",
+          "rede_exportada": "D0"
+        },
+        {
+          "simulide": "Z80-1-PORTD0",
+          "kicad": "U10.14",
+          "funcao": "D_{0}",
+          "rede_exportada": "D0"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D1": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B1",
+          "kicad": "U8.17",
+          "funcao": "B1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "74HC245-441-B1",
+          "kicad": "U9.17",
+          "funcao": "B1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "74HC373-430-D1",
+          "kicad": "U6.4",
+          "funcao": "D1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "74HC373-431-D1",
+          "kicad": "U7.4",
+          "funcao": "D1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "Memory-27-out1",
+          "kicad": "U12.12",
+          "funcao": "Q1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "Memory-9-out1",
+          "kicad": "U11.12",
+          "funcao": "D1",
+          "rede_exportada": "D1"
+        },
+        {
+          "simulide": "Z80-1-PORTD1",
+          "kicad": "U10.15",
+          "funcao": "D_{1}",
+          "rede_exportada": "D1"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D2": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B2",
+          "kicad": "U8.16",
+          "funcao": "B2",
+          "rede_exportada": "D2"
+        },
+        {
+          "simulide": "74HC245-441-B2",
+          "kicad": "U9.16",
+          "funcao": "B2",
+          "rede_exportada": "D2"
+        },
+        {
+          "simulide": "74HC373-430-D2",
+          "kicad": "U6.7",
+          "funcao": "D2",
+          "rede_exportada": "D2"
+        },
+        {
+          "simulide": "Memory-27-out2",
+          "kicad": "U12.13",
+          "funcao": "Q2",
+          "rede_exportada": "D2"
+        },
+        {
+          "simulide": "Memory-9-out2",
+          "kicad": "U11.13",
+          "funcao": "D2",
+          "rede_exportada": "D2"
+        },
+        {
+          "simulide": "Z80-1-PORTD2",
+          "kicad": "U10.12",
+          "funcao": "D_{2}",
+          "rede_exportada": "D2"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D3": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B3",
+          "kicad": "U8.15",
+          "funcao": "B3",
+          "rede_exportada": "D3"
+        },
+        {
+          "simulide": "74HC245-441-B3",
+          "kicad": "U9.15",
+          "funcao": "B3",
+          "rede_exportada": "D3"
+        },
+        {
+          "simulide": "74HC373-430-D3",
+          "kicad": "U6.8",
+          "funcao": "D3",
+          "rede_exportada": "D3"
+        },
+        {
+          "simulide": "Memory-27-out3",
+          "kicad": "U12.15",
+          "funcao": "Q3",
+          "rede_exportada": "D3"
+        },
+        {
+          "simulide": "Memory-9-out3",
+          "kicad": "U11.15",
+          "funcao": "D3",
+          "rede_exportada": "D3"
+        },
+        {
+          "simulide": "Z80-1-PORTD3",
+          "kicad": "U10.8",
+          "funcao": "D_{3}",
+          "rede_exportada": "D3"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D4": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B4",
+          "kicad": "U8.14",
+          "funcao": "B4",
+          "rede_exportada": "D4"
+        },
+        {
+          "simulide": "74HC245-441-B4",
+          "kicad": "U9.14",
+          "funcao": "B4",
+          "rede_exportada": "D4"
+        },
+        {
+          "simulide": "74HC373-430-D4",
+          "kicad": "U6.13",
+          "funcao": "D4",
+          "rede_exportada": "D4"
+        },
+        {
+          "simulide": "Memory-27-out4",
+          "kicad": "U12.16",
+          "funcao": "Q4",
+          "rede_exportada": "D4"
+        },
+        {
+          "simulide": "Memory-9-out4",
+          "kicad": "U11.16",
+          "funcao": "D4",
+          "rede_exportada": "D4"
+        },
+        {
+          "simulide": "Z80-1-PORTD4",
+          "kicad": "U10.7",
+          "funcao": "D_{4}",
+          "rede_exportada": "D4"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D5": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B5",
+          "kicad": "U8.13",
+          "funcao": "B5",
+          "rede_exportada": "D5"
+        },
+        {
+          "simulide": "74HC245-441-B5",
+          "kicad": "U9.13",
+          "funcao": "B5",
+          "rede_exportada": "D5"
+        },
+        {
+          "simulide": "74HC373-430-D5",
+          "kicad": "U6.14",
+          "funcao": "D5",
+          "rede_exportada": "D5"
+        },
+        {
+          "simulide": "Memory-27-out5",
+          "kicad": "U12.17",
+          "funcao": "Q5",
+          "rede_exportada": "D5"
+        },
+        {
+          "simulide": "Memory-9-out5",
+          "kicad": "U11.17",
+          "funcao": "D5",
+          "rede_exportada": "D5"
+        },
+        {
+          "simulide": "Z80-1-PORTD5",
+          "kicad": "U10.9",
+          "funcao": "D_{5}",
+          "rede_exportada": "D5"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D6": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B6",
+          "kicad": "U8.12",
+          "funcao": "B6",
+          "rede_exportada": "D6"
+        },
+        {
+          "simulide": "74HC245-441-B6",
+          "kicad": "U9.12",
+          "funcao": "B6",
+          "rede_exportada": "D6"
+        },
+        {
+          "simulide": "74HC373-430-D6",
+          "kicad": "U6.17",
+          "funcao": "D6",
+          "rede_exportada": "D6"
+        },
+        {
+          "simulide": "Memory-27-out6",
+          "kicad": "U12.18",
+          "funcao": "Q6",
+          "rede_exportada": "D6"
+        },
+        {
+          "simulide": "Memory-9-out6",
+          "kicad": "U11.18",
+          "funcao": "D6",
+          "rede_exportada": "D6"
+        },
+        {
+          "simulide": "Z80-1-PORTD6",
+          "kicad": "U10.10",
+          "funcao": "D_{6}",
+          "rede_exportada": "D6"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "D7": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-B7",
+          "kicad": "U8.11",
+          "funcao": "B7",
+          "rede_exportada": "D7"
+        },
+        {
+          "simulide": "74HC245-441-B7",
+          "kicad": "U9.11",
+          "funcao": "B7",
+          "rede_exportada": "D7"
+        },
+        {
+          "simulide": "74HC373-430-D7",
+          "kicad": "U6.18",
+          "funcao": "D7",
+          "rede_exportada": "D7"
+        },
+        {
+          "simulide": "Memory-27-out7",
+          "kicad": "U12.19",
+          "funcao": "Q7",
+          "rede_exportada": "D7"
+        },
+        {
+          "simulide": "Memory-9-out7",
+          "kicad": "U11.19",
+          "funcao": "D7",
+          "rede_exportada": "D7"
+        },
+        {
+          "simulide": "Z80-1-PORTD7",
+          "kicad": "U10.13",
+          "funcao": "D_{7}",
+          "rede_exportada": "D7"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RESET_N": {
+      "traduzidos": [
+        {
+          "simulide": "And Gate-704-out",
+          "kicad": "U13.5",
+          "funcao": "~{RESET}",
+          "rede_exportada": "RESET_N"
+        },
+        {
+          "simulide": "Resistor-703-lPin",
+          "kicad": "R1.2",
+          "funcao": "",
+          "rede_exportada": "RESET_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0RESET",
+          "kicad": "U10.26",
+          "funcao": "~{RESET}",
+          "rede_exportada": "RESET_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "VCC": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-AB/!BA",
+          "kicad": "U8.1",
+          "funcao": "A->B",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "74HC245-441-AB/!BA",
+          "kicad": "U9.1",
+          "funcao": "A->B",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-721-lPin",
+          "kicad": "C1.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-722-lPin",
+          "kicad": "C2.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-723-lPin",
+          "kicad": "C3.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-724-lPin",
+          "kicad": "C4.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-725-lPin",
+          "kicad": "C5.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-726-lPin",
+          "kicad": "C6.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-727-lPin",
+          "kicad": "C7.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-728-lPin",
+          "kicad": "C8.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-729-lPin",
+          "kicad": "C9.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-730-lPin",
+          "kicad": "C10.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-731-lPin",
+          "kicad": "C11.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-732-lPin",
+          "kicad": "C12.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Capacitor-733-lPin",
+          "kicad": "C13.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Fixed Voltage-401-outnod",
+          "kicad": "J1.1",
+          "funcao": "Pin_1",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Memory-9-Pin_We",
+          "kicad": "U11.27",
+          "funcao": "~{WE}",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Resistor-703-rPin",
+          "kicad": "R1.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Resistor-711-lPin",
+          "kicad": "R4.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Resistor-712-lPin",
+          "kicad": "R5.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Resistor-713-lPin",
+          "kicad": "R6.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        },
+        {
+          "simulide": "Resistor-714-lPin",
+          "kicad": "R7.1",
+          "funcao": "",
+          "rede_exportada": "VCC"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "C14.1",
+        "R8.1",
+        "U1.16",
+        "U10.11",
+        "U11.28",
+        "U12.28",
+        "U13.7",
+        "U13.8",
+        "U2.14",
+        "U3.14",
+        "U4.14",
+        "U5.14",
+        "U6.20",
+        "U7.20",
+        "U8.20",
+        "U9.20",
+        "X1.1",
+        "X1.14"
+      ],
+      "excecoes": {
+        "And Gate-704-in1": "A detecção ideal de alimentação é substituída por SENSE em U13.7.",
+        "Resistor-701-lPin": "A resistência de carga do modelo é substituída pela fonte interna de CT."
+      }
+    },
+    "CLK": {
+      "traduzidos": [
+        {
+          "simulide": "Clock-2-outnod",
+          "kicad": "X1.8",
+          "funcao": "OUT",
+          "rede_exportada": "CLK"
+        },
+        {
+          "simulide": "Z80-1-CPORT0CLK",
+          "kicad": "U10.6",
+          "funcao": "CLK",
+          "rede_exportada": "CLK"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RD_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-412-1B",
+          "kicad": "U4.2",
+          "funcao": "",
+          "rede_exportada": "RD_N"
+        },
+        {
+          "simulide": "74HC32-412-2B",
+          "kicad": "U4.5",
+          "funcao": "",
+          "rede_exportada": "RD_N"
+        },
+        {
+          "simulide": "Memory-27-Pin_outEnable",
+          "kicad": "U12.22",
+          "funcao": "~{OE}",
+          "rede_exportada": "RD_N"
+        },
+        {
+          "simulide": "Memory-9-Pin_outEnable",
+          "kicad": "U11.22",
+          "funcao": "~{OE}",
+          "rede_exportada": "RD_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0RD",
+          "kicad": "U10.21",
+          "funcao": "~{RD}",
+          "rede_exportada": "RD_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "WR_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-411-2B",
+          "kicad": "U3.5",
+          "funcao": "",
+          "rede_exportada": "WR_N"
+        },
+        {
+          "simulide": "74HC32-411-4B",
+          "kicad": "U3.13",
+          "funcao": "",
+          "rede_exportada": "WR_N"
+        },
+        {
+          "simulide": "Memory-27-Pin_We",
+          "kicad": "U12.27",
+          "funcao": "~{WE}",
+          "rede_exportada": "WR_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0WR",
+          "kicad": "U10.22",
+          "funcao": "~{WR}",
+          "rede_exportada": "WR_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "IORQ_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-!E1",
+          "kicad": "U1.4",
+          "funcao": "~{E0}",
+          "rede_exportada": "IORQ_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0IORQ",
+          "kicad": "U10.20",
+          "funcao": "~{IORQ}",
+          "rede_exportada": "IORQ_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "MREQ_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-410-1B",
+          "kicad": "U2.2",
+          "funcao": "",
+          "rede_exportada": "MREQ_N"
+        },
+        {
+          "simulide": "74HC32-410-3B",
+          "kicad": "U2.10",
+          "funcao": "",
+          "rede_exportada": "MREQ_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0MREQ",
+          "kicad": "U10.19",
+          "funcao": "~{MREQ}",
+          "rede_exportada": "MREQ_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "M1_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-E3",
+          "kicad": "U1.6",
+          "funcao": "E2",
+          "rede_exportada": "M1_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0M1",
+          "kicad": "U10.27",
+          "funcao": "~{M1}",
+          "rede_exportada": "M1_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RFSH_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-1A",
+          "kicad": "U5.1",
+          "funcao": "",
+          "rede_exportada": "RFSH_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0RFSH",
+          "kicad": "U10.28",
+          "funcao": "~{RFSH}",
+          "rede_exportada": "RFSH_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "HALT_N": {
+      "traduzidos": [],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {
+        "Z80-1-CPORT0HALT": "U10.18 sem consumidor na referência; recebe marcador NC."
+      }
+    },
+    "ROM_CS_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-410-2Y",
+          "kicad": "U2.6",
+          "funcao": "",
+          "rede_exportada": "ROM_CS_N"
+        },
+        {
+          "simulide": "Memory-9-Pin_Cs",
+          "kicad": "U11.20",
+          "funcao": "~{CS}",
+          "rede_exportada": "ROM_CS_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RAM_CS_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-410-4Y",
+          "kicad": "U2.11",
+          "funcao": "",
+          "rede_exportada": "RAM_CS_N"
+        },
+        {
+          "simulide": "Memory-27-Pin_Cs",
+          "kicad": "U12.20",
+          "funcao": "~{CS}",
+          "rede_exportada": "RAM_CS_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "UART_RX": {
+      "traduzidos": [],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {
+        "SerialTerm-70-pin0": "Terminal virtual substituído pelo USB serial do Uno.",
+        "Uno-69-0": "UART interna do Uno; pad A1.15 sem ligação na PCB."
+      }
+    },
+    "UART_TX": {
+      "traduzidos": [],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {
+        "SerialTerm-70-pin1": "Terminal virtual substituído pelo USB serial do Uno.",
+        "Uno-69-1": "UART interna do Uno; pad A1.16 sem ligação na PCB."
+      }
+    },
+    "REQ": {
+      "traduzidos": [
+        {
+          "simulide": "74HC373-431-Q0",
+          "kicad": "U7.2",
+          "funcao": "O0",
+          "rede_exportada": "REQ"
+        },
+        {
+          "simulide": "Uno-69-10",
+          "kicad": "A1.25",
+          "funcao": "D10",
+          "rede_exportada": "REQ"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "ACK": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-441-A0",
+          "kicad": "U9.2",
+          "funcao": "A0",
+          "rede_exportada": "ACK"
+        },
+        {
+          "simulide": "Uno-69-11",
+          "kicad": "A1.26",
+          "funcao": "D11",
+          "rede_exportada": "ACK"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "R3.1"
+      ],
+      "excecoes": {}
+    },
+    "RX_MODE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC373-431-Q1",
+          "kicad": "U7.5",
+          "funcao": "O1",
+          "rede_exportada": "RX_MODE"
+        },
+        {
+          "simulide": "Uno-69-12",
+          "kicad": "A1.27",
+          "funcao": "D12",
+          "rede_exportada": "RX_MODE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "DRIVE_RX": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-6A",
+          "kicad": "U5.13",
+          "funcao": "",
+          "rede_exportada": "DRIVE_RX"
+        },
+        {
+          "simulide": "74HC373-430-!OE",
+          "kicad": "U6.1",
+          "funcao": "OE",
+          "rede_exportada": "DRIVE_RX"
+        },
+        {
+          "simulide": "Uno-69-13",
+          "kicad": "A1.28",
+          "funcao": "D13",
+          "rede_exportada": "DRIVE_RX"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "R2.1"
+      ],
+      "excecoes": {}
+    },
+    "P0": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A0",
+          "kicad": "U8.2",
+          "funcao": "A0",
+          "rede_exportada": "P0"
+        },
+        {
+          "simulide": "74HC373-430-Q0",
+          "kicad": "U6.2",
+          "funcao": "O0",
+          "rede_exportada": "P0"
+        },
+        {
+          "simulide": "Uno-69-2",
+          "kicad": "A1.17",
+          "funcao": "D2",
+          "rede_exportada": "P0"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P1": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A1",
+          "kicad": "U8.3",
+          "funcao": "A1",
+          "rede_exportada": "P1"
+        },
+        {
+          "simulide": "74HC373-430-Q1",
+          "kicad": "U6.5",
+          "funcao": "O1",
+          "rede_exportada": "P1"
+        },
+        {
+          "simulide": "Uno-69-3",
+          "kicad": "A1.18",
+          "funcao": "D3",
+          "rede_exportada": "P1"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P2": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A2",
+          "kicad": "U8.4",
+          "funcao": "A2",
+          "rede_exportada": "P2"
+        },
+        {
+          "simulide": "74HC373-430-Q2",
+          "kicad": "U6.6",
+          "funcao": "O2",
+          "rede_exportada": "P2"
+        },
+        {
+          "simulide": "Uno-69-4",
+          "kicad": "A1.19",
+          "funcao": "D4",
+          "rede_exportada": "P2"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P3": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A3",
+          "kicad": "U8.5",
+          "funcao": "A3",
+          "rede_exportada": "P3"
+        },
+        {
+          "simulide": "74HC373-430-Q3",
+          "kicad": "U6.9",
+          "funcao": "O3",
+          "rede_exportada": "P3"
+        },
+        {
+          "simulide": "Uno-69-5",
+          "kicad": "A1.20",
+          "funcao": "D5",
+          "rede_exportada": "P3"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P4": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A4",
+          "kicad": "U8.6",
+          "funcao": "A4",
+          "rede_exportada": "P4"
+        },
+        {
+          "simulide": "74HC373-430-Q4",
+          "kicad": "U6.12",
+          "funcao": "O4",
+          "rede_exportada": "P4"
+        },
+        {
+          "simulide": "Uno-69-6",
+          "kicad": "A1.21",
+          "funcao": "D6",
+          "rede_exportada": "P4"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P5": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A5",
+          "kicad": "U8.7",
+          "funcao": "A5",
+          "rede_exportada": "P5"
+        },
+        {
+          "simulide": "74HC373-430-Q5",
+          "kicad": "U6.15",
+          "funcao": "O5",
+          "rede_exportada": "P5"
+        },
+        {
+          "simulide": "Uno-69-7",
+          "kicad": "A1.22",
+          "funcao": "D7",
+          "rede_exportada": "P5"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P6": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A6",
+          "kicad": "U8.8",
+          "funcao": "A6",
+          "rede_exportada": "P6"
+        },
+        {
+          "simulide": "74HC373-430-Q6",
+          "kicad": "U6.16",
+          "funcao": "O6",
+          "rede_exportada": "P6"
+        },
+        {
+          "simulide": "Uno-69-8",
+          "kicad": "A1.23",
+          "funcao": "D8",
+          "rede_exportada": "P6"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "P7": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-A7",
+          "kicad": "U8.9",
+          "funcao": "A7",
+          "rede_exportada": "P7"
+        },
+        {
+          "simulide": "74HC373-430-Q7",
+          "kicad": "U6.19",
+          "funcao": "O7",
+          "rede_exportada": "P7"
+        },
+        {
+          "simulide": "Uno-69-9",
+          "kicad": "A1.24",
+          "funcao": "D9",
+          "rede_exportada": "P7"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "GND": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-!E2",
+          "kicad": "U1.5",
+          "funcao": "~{E1}",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A1",
+          "kicad": "U9.3",
+          "funcao": "A1",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A2",
+          "kicad": "U9.4",
+          "funcao": "A2",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A3",
+          "kicad": "U9.5",
+          "funcao": "A3",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A4",
+          "kicad": "U9.6",
+          "funcao": "A4",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A5",
+          "kicad": "U9.7",
+          "funcao": "A5",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A6",
+          "kicad": "U9.8",
+          "funcao": "A6",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC245-441-A7",
+          "kicad": "U9.9",
+          "funcao": "A7",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC32-412-4A",
+          "kicad": "U4.12",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC32-412-4B",
+          "kicad": "U4.13",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-!OE",
+          "kicad": "U7.1",
+          "funcao": "OE",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D2",
+          "kicad": "U7.7",
+          "funcao": "D2",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D3",
+          "kicad": "U7.8",
+          "funcao": "D3",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D4",
+          "kicad": "U7.13",
+          "funcao": "D4",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D5",
+          "kicad": "U7.14",
+          "funcao": "D5",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D6",
+          "kicad": "U7.17",
+          "funcao": "D6",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "74HC373-431-D7",
+          "kicad": "U7.18",
+          "funcao": "D7",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-702-rPin",
+          "kicad": "C16.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-721-rPin",
+          "kicad": "C1.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-722-rPin",
+          "kicad": "C2.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-723-rPin",
+          "kicad": "C3.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-724-rPin",
+          "kicad": "C4.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-725-rPin",
+          "kicad": "C5.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-726-rPin",
+          "kicad": "C6.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-727-rPin",
+          "kicad": "C7.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-728-rPin",
+          "kicad": "C8.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-729-rPin",
+          "kicad": "C9.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-730-rPin",
+          "kicad": "C10.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-731-rPin",
+          "kicad": "C11.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-732-rPin",
+          "kicad": "C12.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Capacitor-733-rPin",
+          "kicad": "C13.2",
+          "funcao": "",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Ground-403-Gnd",
+          "kicad": "J1.2",
+          "funcao": "Pin_2",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Push-706-switch0pinN",
+          "kicad": "J3.2",
+          "funcao": "Pin_2",
+          "rede_exportada": "GND"
+        },
+        {
+          "simulide": "Uno-69-GND2",
+          "kicad": "A1.29",
+          "funcao": "GND",
+          "rede_exportada": "GND"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "A1.6",
+        "A1.7",
+        "C14.2",
+        "C15.2",
+        "R2.2",
+        "R3.2",
+        "R9.2",
+        "U1.8",
+        "U10.29",
+        "U11.14",
+        "U12.14",
+        "U13.4",
+        "U2.7",
+        "U3.7",
+        "U4.7",
+        "U5.7",
+        "U6.10",
+        "U7.10",
+        "U8.10",
+        "U9.10",
+        "X1.7"
+      ],
+      "excecoes": {}
+    },
+    "IO_CS_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC138-404-!Q0",
+          "kicad": "U1.15",
+          "funcao": "~{Y0}",
+          "rede_exportada": "IO_CS_N"
+        },
+        {
+          "simulide": "74HC32-411-1A",
+          "kicad": "U3.1",
+          "funcao": "",
+          "rede_exportada": "IO_CS_N"
+        },
+        {
+          "simulide": "74HC32-411-3A",
+          "kicad": "U3.9",
+          "funcao": "",
+          "rede_exportada": "IO_CS_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "ROM_BASE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-410-1Y",
+          "kicad": "U2.3",
+          "funcao": "",
+          "rede_exportada": "ROM_BASE"
+        },
+        {
+          "simulide": "74HC32-410-2A",
+          "kicad": "U2.4",
+          "funcao": "",
+          "rede_exportada": "ROM_BASE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "REFRESH": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-1Y",
+          "kicad": "U5.2",
+          "funcao": "",
+          "rede_exportada": "REFRESH"
+        },
+        {
+          "simulide": "74HC32-410-2B",
+          "kicad": "U2.5",
+          "funcao": "",
+          "rede_exportada": "REFRESH"
+        },
+        {
+          "simulide": "74HC32-410-4B",
+          "kicad": "U2.13",
+          "funcao": "",
+          "rede_exportada": "REFRESH"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "NOT_A15": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-2Y",
+          "kicad": "U5.4",
+          "funcao": "",
+          "rede_exportada": "NOT_A15"
+        },
+        {
+          "simulide": "74HC32-410-3A",
+          "kicad": "U2.9",
+          "funcao": "",
+          "rede_exportada": "NOT_A15"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RAM_BASE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-410-3Y",
+          "kicad": "U2.8",
+          "funcao": "",
+          "rede_exportada": "RAM_BASE"
+        },
+        {
+          "simulide": "74HC32-410-4A",
+          "kicad": "U2.12",
+          "funcao": "",
+          "rede_exportada": "RAM_BASE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "DATA_SEL": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-411-1Y",
+          "kicad": "U3.3",
+          "funcao": "",
+          "rede_exportada": "DATA_SEL"
+        },
+        {
+          "simulide": "74HC32-411-2A",
+          "kicad": "U3.4",
+          "funcao": "",
+          "rede_exportada": "DATA_SEL"
+        },
+        {
+          "simulide": "74HC32-412-2A",
+          "kicad": "U4.4",
+          "funcao": "",
+          "rede_exportada": "DATA_SEL"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "DATA_WRITE_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-4A",
+          "kicad": "U5.9",
+          "funcao": "",
+          "rede_exportada": "DATA_WRITE_N"
+        },
+        {
+          "simulide": "74HC32-411-2Y",
+          "kicad": "U3.6",
+          "funcao": "",
+          "rede_exportada": "DATA_WRITE_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "NOT_A0": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-3Y",
+          "kicad": "U5.6",
+          "funcao": "",
+          "rede_exportada": "NOT_A0"
+        },
+        {
+          "simulide": "74HC32-411-3B",
+          "kicad": "U3.10",
+          "funcao": "",
+          "rede_exportada": "NOT_A0"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "CTRL_SEL": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-411-3Y",
+          "kicad": "U3.8",
+          "funcao": "",
+          "rede_exportada": "CTRL_SEL"
+        },
+        {
+          "simulide": "74HC32-411-4A",
+          "kicad": "U3.12",
+          "funcao": "",
+          "rede_exportada": "CTRL_SEL"
+        },
+        {
+          "simulide": "74HC32-412-1A",
+          "kicad": "U4.1",
+          "funcao": "",
+          "rede_exportada": "CTRL_SEL"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "CTRL_WRITE_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-5A",
+          "kicad": "U5.11",
+          "funcao": "",
+          "rede_exportada": "CTRL_WRITE_N"
+        },
+        {
+          "simulide": "74HC32-411-4Y",
+          "kicad": "U3.11",
+          "funcao": "",
+          "rede_exportada": "CTRL_WRITE_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "STATUS_OE_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-441-!OE",
+          "kicad": "U9.19",
+          "funcao": "CE",
+          "rede_exportada": "STATUS_OE_N"
+        },
+        {
+          "simulide": "74HC32-412-1Y",
+          "kicad": "U4.3",
+          "funcao": "",
+          "rede_exportada": "STATUS_OE_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "DATA_READ_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC32-412-2Y",
+          "kicad": "U4.6",
+          "funcao": "",
+          "rede_exportada": "DATA_READ_N"
+        },
+        {
+          "simulide": "74HC32-412-3A",
+          "kicad": "U4.9",
+          "funcao": "",
+          "rede_exportada": "DATA_READ_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "NOT_DRIVE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-6Y",
+          "kicad": "U5.12",
+          "funcao": "",
+          "rede_exportada": "NOT_DRIVE"
+        },
+        {
+          "simulide": "74HC32-412-3B",
+          "kicad": "U4.10",
+          "funcao": "",
+          "rede_exportada": "NOT_DRIVE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RX_OE_N": {
+      "traduzidos": [
+        {
+          "simulide": "74HC245-440-!OE",
+          "kicad": "U8.19",
+          "funcao": "CE",
+          "rede_exportada": "RX_OE_N"
+        },
+        {
+          "simulide": "74HC32-412-3Y",
+          "kicad": "U4.8",
+          "funcao": "",
+          "rede_exportada": "RX_OE_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "DATA_LE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-4Y",
+          "kicad": "U5.8",
+          "funcao": "",
+          "rede_exportada": "DATA_LE"
+        },
+        {
+          "simulide": "74HC373-430-LE",
+          "kicad": "U6.11",
+          "funcao": "LE",
+          "rede_exportada": "DATA_LE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "CTRL_LE": {
+      "traduzidos": [
+        {
+          "simulide": "74HC04-420-5Y",
+          "kicad": "U5.10",
+          "funcao": "",
+          "rede_exportada": "CTRL_LE"
+        },
+        {
+          "simulide": "74HC373-431-LE",
+          "kicad": "U7.11",
+          "funcao": "LE",
+          "rede_exportada": "CTRL_LE"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "INT_N": {
+      "traduzidos": [
+        {
+          "simulide": "Resistor-711-rPin",
+          "kicad": "R4.2",
+          "funcao": "",
+          "rede_exportada": "INT_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0INT",
+          "kicad": "U10.16",
+          "funcao": "~{INT}",
+          "rede_exportada": "INT_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "NMI_N": {
+      "traduzidos": [
+        {
+          "simulide": "Resistor-712-rPin",
+          "kicad": "R5.2",
+          "funcao": "",
+          "rede_exportada": "NMI_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0NMI",
+          "kicad": "U10.17",
+          "funcao": "~{NMI}",
+          "rede_exportada": "NMI_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "WAIT_N": {
+      "traduzidos": [
+        {
+          "simulide": "Resistor-713-rPin",
+          "kicad": "R6.2",
+          "funcao": "",
+          "rede_exportada": "WAIT_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0WAIT",
+          "kicad": "U10.24",
+          "funcao": "~{WAIT}",
+          "rede_exportada": "WAIT_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "BUSRQ_N": {
+      "traduzidos": [
+        {
+          "simulide": "Resistor-714-rPin",
+          "kicad": "R7.2",
+          "funcao": "",
+          "rede_exportada": "BUSRQ_N"
+        },
+        {
+          "simulide": "Z80-1-CPORT0BUSRQ",
+          "kicad": "U10.25",
+          "funcao": "~{BUSREQ}",
+          "rede_exportada": "BUSRQ_N"
+        }
+      ],
+      "terminais_fisicos_adicionais": [],
+      "excecoes": {}
+    },
+    "RESET_CT": {
+      "traduzidos": [
+        {
+          "simulide": "Capacitor-702-lPin",
+          "kicad": "C16.1",
+          "funcao": "",
+          "rede_exportada": "RESET_CT"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "U13.3"
+      ],
+      "excecoes": {
+        "And Gate-704-in0": "O comparador ideal é substituído pelo temporizador do supervisor.",
+        "Resistor-701-rPin": "A resistência de carga do modelo é substituída pela fonte interna de CT.",
+        "Resistor-705-lPin": "A descarga manual do modelo é substituída pela entrada RESIN."
+      }
+    },
+    "RESET_BOTAO": {
+      "traduzidos": [
+        {
+          "simulide": "Push-706-pinP0",
+          "kicad": "J3.1",
+          "funcao": "Pin_1",
+          "rede_exportada": "RESET_BOTAO"
+        }
+      ],
+      "terminais_fisicos_adicionais": [
+        "R8.2",
+        "U13.2"
+      ],
+      "excecoes": {
+        "Resistor-705-rPin": "A descarga manual do modelo é substituída pela entrada RESIN."
+      }
+    },
+    "RESET_REF": {
+      "traduzidos": [],
+      "terminais_fisicos_adicionais": [
+        "U13.1",
+        "C15.1"
+      ],
+      "excecoes": {}
+    },
+    "RESET_H": {
+      "traduzidos": [],
+      "terminais_fisicos_adicionais": [
+        "U13.6",
+        "R9.1"
+      ],
+      "excecoes": {}
+    }
+  },
+  "kicad": "10.0.8",
+  "simulacoes": {
+    "hiraishin-integrado-cis-fisico.sim1": {
+      "clock": "1.8432 MHz",
+      "cpu_cmos": "false",
+      "rom_sha256": "8a12ba7ca1a4bad63f8ae56b9bf905f2c019f6e766e73c3ab8e008cd5582ff78"
+    }
+  },
+  "sha256_mapeamento": "298371a1d7236ee3316e90f5f0fa69d188d7ae991f225f6d88e405cee5b22a2d",
+  "sha256_csv_pinagem": "037d83ad48813316d5a5acea6a25c4282cdfaced6532988a6973266db1f09cdb",
+  "erc_exit_code": 5
+}

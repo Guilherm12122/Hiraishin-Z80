@@ -4,12 +4,14 @@ Execute os comandos na raiz do repositório com Python 3.11 ou superior. Os scri
 
 ## SimulIDE
 
-1. Abra [hiraishin-integrado-cis-tudo-por-fios.sim1](../simulation/circuit-2/hiraishin-integrado-cis-tudo-por-fios.sim1) no SimulIDE 1.1.0-SR2. Confira Z80 a 10 kHz e Uno a 16 MHz. Se o programa do Uno não for carregado automaticamente, selecione [ponte-bidirecional.ino.hex](../firmware/arduino/ponte-bidirecional/ponte-bidirecional.ino.hex) nas propriedades do módulo. A ROM já está embutida.
+O [Circuito 2 oficial](../simulation/circuit-2/physical/hiraishin-integrado-cis-fisico.sim1) usa 1,8432 MHz. Para a bateria automatizada de carga e execução nas duas frequências, siga o [relatório da bancada instrumentada](../simulation/circuit-2/investigation/relatorio.md). O timeout nominal é de cerca de 567 ms em tempo simulado.
+
+1. Para o roteiro manual, abra o [perfil de diagnóstico de 10 kHz](../simulation/circuit-2/physical/hiraishin-integrado-cis-fisico-diagnostico.sim1) no SimulIDE 1.1.0-SR2. Confira Uno a 16 MHz. Se o programa do Uno não carregar automaticamente, selecione [ponte-bidirecional.ino.hex](../firmware/arduino/ponte-bidirecional/ponte-bidirecional.ino.hex) nas propriedades do módulo. A ROM já está embutida.
 2. Abra o monitor de `SerialTerm-70` pelo menu de contexto. Configure 9600 baud, 8 bits, sem paridade, um bit de parada e envio CR ou CRLF. Inicie a simulação e aguarde `HIRAISHIN SO 0.1`, `HELP LOAD RUN` e `H>`.
 3. Confira que `HELP` responde e que `RUN` antes de `LOAD` informa que falta uma aplicação válida.
 4. Digite `LOAD` e espere `Espere +.`. Abra [adivinhacao.hex](../software/examples/adivinhacao.hex) em um editor. Envie uma linha de cada vez e espere `+` após cada registro de dados. Após `:00000001FF`, aguarde `LOAD OK` e o prompt.
 5. Digite `RUN`, depois `3` e `7`. Espere `Maior!`, `Acertou!`, `Retorno ao SO` e o prompt. `Q` encerra a aplicação.
-6. Com o clock e o Uno funcionando, leve a fonte `RESET CPU` a 0 V durante pelo menos três ciclos completos e volte a 5 V. O banner deve reaparecer e `RUN` deve rejeitar a carga anterior. Repita durante um pedido ativo e confirme a recuperação do handshake.
+6. Com o clock e o Uno funcionando, acione o botão `RESET CPU` do modelo e confirme que `RESET_N` fica baixo por pelo menos três ciclos completos. O banner deve reaparecer e `RUN` deve rejeitar a carga anterior. Repita durante um pedido ativo e confira a recuperação do handshake.
 7. Em nova carga, provoque checksum incorreto em um registro e confirme `LOAD ERRO` e `RUN` indisponível. Para validar temporização, observe `REQ`, `ACK`, `DRIVE_RX` e os enables de TX/RX/ACK nas trocas de direção.
 
 Para uma tty Linux já conectada ao terminal do Hiraishin, use `python3 tools/enviar-programa.py /dev/ttyUSB0 software/examples/adivinhacao.hex`, substituindo o dispositivo pelo seu. O script espera o prompt, envia `LOAD` e aguarda a confirmação de cada registro. Digite `RUN` no terminal após o envio. Para o terminal interno do SimulIDE, use o envio manual. [SimulIDE 1.1.0-SR2](https://simulide.com/p/download110/)
@@ -43,7 +45,7 @@ python tools/gerar_software.py --verificar --arduino-cli arduino-cli
 Instale o KiCad 10 com as bibliotecas oficiais. A revisão foi conferida com o KiCad 10.0.8. Passe `--kicad-cli` e `--bibliotecas` se a disposição da instalação for diferente. Gere em uma pasta de build para comparar com o esquema versionado. O gerador lê a simulação oficial e seu mapeamento dentro do clone.
 
 ```sh
-python hardware/kicad/REV1/gerar_esquematico.py --saida build/kicad
+python hardware/kicad/REV2/gerar_esquematico.py --saida build/kicad-rev2
 ```
 
-O código de saída 5 indica violações no ERC, inclusive avisos. Confira o JSON para distinguir a classificação. Nesta revisão são esperados sete avisos do buffer de ACK e zero erros. [Validação do KiCad](../hardware/kicad/REV1/VALIDACAO.md)
+O código de saída 5 indica violações no ERC, inclusive avisos. Nesta revisão são esperados sete avisos do buffer de ACK e zero erros. [Validação do KiCad](../hardware/kicad/REV2/VALIDACAO.md)

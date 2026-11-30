@@ -1,6 +1,16 @@
 # Validação da revisão
 
-## Proveniência da imagem oficial
+## Circuito oficial de 1,8432 MHz e KiCad REV2
+
+A ROM embutida no perfil nominal e no diagnóstico de 10 kHz coincide em todos os endereços da janela de 32 KiB com `rom-completa.hex`. O SjASMPlus 1.24.0 reproduziu os 993 bytes programados da ROM, a aplicação e os dois diagnósticos. O SHA-256 da janela de 32 KiB é `0793a2472edee3ab4a1d64cc2d410dafc457d4ee77751c384a90287ceb1cdaa5`.
+
+A comparação com a versão direta original da pasta externa `Circuito-2` encontrou exatamente quatro diferenças. Os endereços `421Ch`, `4235h`, `4267h` e `4291h` passam de `08h` para `50h`. São os bytes altos de `LD BC,0800h` para `LD BC,5000h`, mudando de 2.048 para 20.480 consultas. A versão tudo-por-fios histórica já consolidada no Git tinha a ROM alinhada ao fonte e coincide com a imagem nominal atual.
+
+O Arduino CLI 1.5.0 compilou o sketch para `arduino:avr:uno` com o núcleo Arduino AVR 1.8.6 e avr-gcc 7.3.0-atmel3.6.1-arduino7. O HEX sem bootloader coincidiu nos 2.436 bytes e no arquivo inteiro, com SHA-256 `6610cc15e846fc450bff13392186b0e1ecee568851baf723304c6aaa456b3a2b`.
+
+O [ensaio SimulIDE](../simulation/circuit-2/investigation/relatorio.md) passou com envio cadenciado nas duas frequências. A [auditoria do KiCad REV2](../hardware/kicad/REV2/VALIDACAO.md) descreve a comparação com o CSV, a pinagem da protoboard, o ERC e as pendências de bancada.
+
+## Proveniência da imagem na consolidação anterior
 
 O ZIP recuperado foi comparado com a pasta extraída `Circuito-2`. As três variantes tinham as mesmas 67 redes e 229 terminais de origem. As duas variantes de 10 kHz usavam a mesma ROM embutida com contadores de 2.048 consultas. A variante denominada `-timeouts` estava a 1 kHz e sua ROM coincidia com ambos os arquivos `rom-completa*.hex`. Esses dois HEX eram iguais e correspondiam à configuração de 20.480 no fonte do SO. A variante `-timeouts` omitia, ainda, os parâmetros explícitos de níveis e atrasos em nove CIs que constam do circuito por fios. A RAM de todas as variantes estava sem imagem persistente. A variante comum por túneis tinha o monitor serial marcado para abrir, enquanto a versão por fios exige abri-lo pelo menu.
 
@@ -8,7 +18,7 @@ Para a simulação oficial foi conservada a fiação direta de 10 kHz, com os pa
 
 O caminho do HEX do Uno foi atualizado para o arquivo versionado no clone. O restante do circuito por fios, os fontes funcionais e os HEX de aplicação e do Arduino foram preservados. Os arquivos descartados do pacote permanecem na origem.
 
-## Verificações desta revisão
+## Verificações registradas na consolidação anterior
 
 | Verificação | Resultado |
 | --- | --- |

@@ -11,14 +11,14 @@ Computador didático de 8 bits desenvolvido para o Projeto Garagem do IFSP. O pr
 | E/S | Decodificação por 74x138, portas OR e inversores. Porta `00h` para dados e `01h` para estado/controle, com espelhos até `1Fh` |
 | Terminal | Arduino Uno, ponte paralela bidirecional, 9600 baud, 8N1 |
 | Software | Boot ROM→RAM, Hiraishin SO 0.1, comandos `HELP`, `LOAD` e `RUN`, carregador Intel HEX e aplicação de adivinhação |
-| Simulador | SimulIDE 1.1.0-SR2, Z80 a 10 kHz e Uno a 16 MHz. ROM embutida e HEX do Uno incluído no repositório |
+| Simulador | SimulIDE 1.1.0-SR2, Z80 a 1,8432 MHz no circuito oficial e Uno a 16 MHz. Perfil de 10 kHz reservado ao diagnóstico |
 
-O Assembly, o sketch e a fiação estão implementados. Nesta revisão passaram os testes Python, a comparação de imagens e redes e o ERC do KiCad, com zero erros e sete avisos documentados. A execução integrada desta cópia no SimulIDE está pendente. O protótipo físico ainda aguarda o primeiro boot e a integração do Uno. Consulte o [registro de validação](docs/validacao.md) e as [pendências elétricas](hardware/kicad/REV1/VALIDACAO.md).
+As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada passou no SimulIDE nas duas frequências com envio Intel HEX cadenciado. A REV2 passou pela comparação de pinagem e pelo ERC, com zero erros e sete avisos documentados. A validação do protótipo em bancada permanece pendente. Consulte o [registro de validação](docs/validacao.md) e as [pendências elétricas da REV2](hardware/kicad/REV2/VALIDACAO.md).
 
 ## Reproduzir
 
-1. Abra o [Circuito 2](simulation/circuit-2/hiraishin-integrado-cis-tudo-por-fios.sim1) no SimulIDE 1.1.0-SR2, confira o firmware do Uno e abra o terminal. Inicie a simulação e aguarde `HIRAISHIN SO 0.1` e `H>`.
-2. Digite `HELP`. Para testar a aplicação, digite `LOAD` e envie o [HEX de adivinhação](software/examples/adivinhacao.hex) linha a linha. Espere `+` entre os registros de dados e `LOAD OK` após o EOF. Digite `RUN`.
+1. Abra o [Circuito 2 oficial de 1,8432 MHz](simulation/circuit-2/physical/hiraishin-integrado-cis-fisico.sim1) no SimulIDE 1.1.0-SR2.
+2. Para testar a aplicação no clock nominal, use o [envio automatizado da bancada](simulation/circuit-2/investigation/relatorio.md). Ele envia o primeiro registro ao receber `Espere +.` e aguarda `+` entre os registros. Para digitação manual, use o [perfil de diagnóstico de 10 kHz](simulation/circuit-2/physical/hiraishin-integrado-cis-fisico-diagnostico.sim1).
 3. Para verificar os arquivos e a arquitetura, execute na raiz do repositório com Python 3.11 ou superior:
 
    ```sh
@@ -27,7 +27,7 @@ O Assembly, o sketch e a fiação estão implementados. Nesta revisão passaram 
    ```
 
 4. Para montar bootloader, SO, exemplo e diagnósticos, use `python tools/gerar_software.py` com o SjASMPlus 1.24.0 disponível. Para compilar o Uno use Arduino CLI com o núcleo `arduino:avr@1.8.6`. O [guia de reprodução](docs/reproducao.md) traz os comandos, a recuperação de falhas e o teste de reset.
-5. Abra o [projeto KiCad REV1](hardware/kicad/REV1/Hiraishin-Z80-REV1.kicad_pro) com o KiCad 10. A [BOM](hardware/bom.csv) distingue as peças previstas no esquema e as referências do protótipo.
+5. Abra o [projeto KiCad REV2](hardware/kicad/REV2/Hiraishin-Z80-REV2.kicad_pro) com o KiCad 10. Confira a [BOM da REV2](hardware/kicad/REV2/bom.csv) e o [relatório de verificação](hardware/kicad/REV2/VALIDACAO.md).
 
 ## Organização
 
@@ -36,9 +36,12 @@ O Assembly, o sketch e a fiação estão implementados. Nesta revisão passaram 
 | `hardware/kicad/REV1/` | Esquemático, gerador e relatórios |
 | `software/` | Bootloader, SO e aplicação |
 | `firmware/arduino/` | Fonte e HEX da ponte bidirecional |
-| `simulation/circuit-2/` | Simulação oficial, mapeamento dos fios e HEX da ROM |
+| `hardware/kicad/REV2/` | Projeto atual da protoboard, esquema, PDF, BOM e validação |
+| `simulation/circuit-2/` | ROM, fiação histórica usada pelo gerador e simulação oficial em `physical/` |
 | `tools/` | Montagem, validação de imagens e envio serial |
 | `tests/` | Testes Python e diagnósticos de bancada |
 | `docs/` | [Arquitetura](docs/arquitetura.md), [reprodução](docs/reproducao.md), [validação](docs/validacao.md) e [inventário da refatoração](docs/refatoracao.md) |
 
 A licença do repositório está pendente de decisão do autor.
+
+O [mapeamento físico](simulation/circuit-2/physical/hiraishin-mapeamento-fisico.json) acompanha o circuito oficial. O [relatório original de equivalência](simulation/circuit-2/physical/EQUIVALENCIA.md) documenta a transição da REV1.
