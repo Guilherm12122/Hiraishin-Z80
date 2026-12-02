@@ -13,7 +13,7 @@ Computador didático de 8 bits desenvolvido para o Projeto Garagem do IFSP. O pr
 | Software | Boot ROM→RAM, Hiraishin SO 0.1, comandos `HELP`, `LOAD` e `RUN`, carregador Intel HEX e aplicação de adivinhação |
 | Simulador | SimulIDE 1.1.0-SR2, Z80 a 1,8432 MHz no circuito oficial e Uno a 16 MHz. Perfil de 10 kHz reservado ao diagnóstico |
 
-As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada passou no SimulIDE nas duas frequências com envio Intel HEX cadenciado. A REV2 passou pela comparação de pinagem e pelo ERC, com zero erros e sete avisos documentados. A validação do protótipo em bancada permanece pendente. Consulte o [registro de validação](docs/validacao.md) e as [pendências elétricas da REV2](hardware/kicad/REV2/VALIDACAO.md).
+As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada passou no SimulIDE nas duas frequências com envio Intel HEX cadenciado. A REV2 passou pela comparação de pinagem e pelo ERC, com zero erros e sete avisos documentados. A bancada já confirmou a alimentação da RAM e o acionamento do botão de reset. A liberação automática do reset e o primeiro boot seguem pendentes. Consulte o [registro de validação](docs/validacao.md) e as [pendências elétricas da REV2](hardware/kicad/REV2/VALIDACAO.md).
 
 ## Reproduzir
 
@@ -35,7 +35,7 @@ As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada
 | --- | --- |
 | `hardware/kicad/REV1/` | Esquemático, gerador e relatórios |
 | `software/` | Bootloader, SO e aplicação |
-| `firmware/arduino/` | Fonte e HEX da ponte bidirecional |
+| `firmware/arduino/` | Ponte bidirecional e [backup do gravador de EEPROM](firmware/arduino/gravador-eeprom/README.md) |
 | `hardware/kicad/REV2/` | Projeto atual da protoboard, esquema, PDF, BOM e validação |
 | `simulation/circuit-2/` | ROM, fiação histórica usada pelo gerador e simulação oficial em `physical/` |
 | `tools/` | Montagem, validação de imagens e envio serial |

@@ -38,3 +38,9 @@ Use as ROMs de diagnóstico com uma EEPROM de teste separada e sem a aplicação
 - [Teste pontual de RAM](../tests/diagnostics/teste-ram.asm) grava padrões em quatro endereços. A e `8001h` recebem `00h` em sucesso e `FFh` em falha. O histórico registra a checagem desses resultados e uma falha provocada na simulação antiga.
 - [Teste de cópia ROM→RAM](../tests/diagnostics/teste-copia-ram.asm) copia oito bytes de `4000h` para `8000h` e executa a rotina em RAM. Os resultados esperados são `A=42h`, `9000h=42h` e `PC=8006h` em HALT. A execução continua pendente no Circuito 2.
 - O teste de comunicação usa o próprio SO e o exemplo para cobrir TX, RX e recuperação. Se o prompt não aparecer, observe a atividade do Z80 e os sinais do [handshake](arquitetura.md) antes de iniciar um `LOAD`.
+
+## Atualização da bancada em 2 de dezembro de 2026
+
+- **Alimentação e botão.** Foram medidos cerca de 5 V na RAM. Com a ponta preta no pino 4 do TL7705, o pino 2 apresentou 5 V com o botão solto e 0 V com o botão pressionado.
+- **Reset automático pendente.** Com o botão solto, o pino 5 do TL7705 apresentou cerca de 1,5 V com o jumper do pino 26 do Z80 desconectado e aproximadamente 0 V ao reconectá-lo. A causa permanece em investigação. A liberação manual com o Z80 conectado, o clock físico e o primeiro boot ainda precisam ser validados.
+- **Gravador de EEPROM.** O [backup da Flash do Uno](../firmware/arduino/gravador-eeprom/README.md) foi conferido contra uma segunda extração. A gravação da ROM na AT28C256 e a comparação por leitura de retorno permanecem pendentes.
