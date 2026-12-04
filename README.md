@@ -35,7 +35,7 @@ As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada
 | --- | --- |
 | `hardware/kicad/REV1/` | Esquemático, gerador e relatórios |
 | `software/` | Bootloader, SO e aplicação |
-| `firmware/arduino/` | Ponte bidirecional e [backup do gravador de EEPROM](firmware/arduino/gravador-eeprom/README.md) |
+| `firmware/arduino/` | Ponte bidirecional e [gravador da AT28C256 com utilitário de programação](firmware/arduino/gravador-eeprom/README.md) |
 | `hardware/kicad/REV2/` | Projeto atual da protoboard, esquema, PDF, BOM e validação |
 | `simulation/circuit-2/` | ROM, fiação histórica usada pelo gerador e simulação oficial em `physical/` |
 | `tools/` | Montagem, validação de imagens e envio serial |

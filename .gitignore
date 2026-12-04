@@ -31,3 +31,7 @@ fp-info-cache
 *.synctex.gz
 *.blg
 *.bbl
+
+# Leituras físicas da AT28C256
+eeprom-backup-*.bin
+rom-lida*.bin
