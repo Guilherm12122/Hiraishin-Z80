@@ -29,6 +29,10 @@ As imagens Z80 e AVR foram reproduzidas a partir dos fontes. A bateria integrada
 4. Para montar bootloader, SO, exemplo e diagnósticos, use `python tools/gerar_software.py` com o SjASMPlus 1.24.0 disponível. Para compilar o Uno use Arduino CLI com o núcleo `arduino:avr@1.8.6`. O [guia de reprodução](docs/reproducao.md) traz os comandos, a recuperação de falhas e o teste de reset.
 5. Abra o [projeto KiCad REV2](hardware/kicad/REV2/Hiraishin-Z80-REV2.kicad_pro) com o KiCad 10. Confira a [BOM da REV2](hardware/kicad/REV2/bom.csv) e o [relatório de verificação](hardware/kicad/REV2/VALIDACAO.md).
 
+## Artigo científico
+
+A [revisão 0.2.0 em PDF](docs/article/Hiraishin_Z80_Artigo_IEEE.pdf) documenta a arquitetura e a validação física do gravador de EEPROM. Consulte o [histórico de revisões](docs/article/CHANGELOG.md) e a [situação dos fontes e instruções de compilação](docs/article/README.md#fontes-e-compilação).
+
 ## Organização
 
 | Diretório | Conteúdo |
